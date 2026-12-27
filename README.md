@@ -33,10 +33,10 @@ launch a game or add it to Registered Games if it does not appear.
 
 To be transparent, this plugin was fully coded by AI, and I have no clue what
 half of the code even does. I just let this get coded because I play a lot of
-GD and hate it when a random-ass Discord sound fucks up my run, but I'm a lazy
-piece of shit and don't want to do two extra clicks to put myself on DND every
+GD and hate it when a random ass Discord sound fucks up my run, but I'm a lazy
+piece of shit and don't want to do two extra clicks to put myself on/off DND every
 time I open and close GD. I enslaved poor ChatGPT to optimize this so anyone
-can use it without coding it themselves. So have fun!
+can use it for their specific games easily without coding it themselves. So have fun ig!
 
 ## Build
 
