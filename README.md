@@ -41,13 +41,12 @@ coding it themselves. So have fun ig!
 
 ## Build
 
-Want to build and install this plugin yourself? Check out this video:
+Vencord is not modular, so you need to build it from source to add custom plugins.
 
-[How To Install Custom Plugins on Vencord (YouTube)](https://www.youtube.com/watch?v=3anTy0EdvsE)
+- **First-time setup:** Follow the [official custom plugins guide](https://docs.vencord.dev/installing/custom-plugins/).
+- **Installing userplugins:** See the [Vencord Discord tutorial in #userplugins](https://discord.com/channels/1015060230222131221/1257038407503446176).
+- **Video tutorial:** [How To Install Custom Plugins on Vencord (YouTube)](https://www.youtube.com/watch?v=3anTy0EdvsE).
 
-The video walks through installing custom Vencord plugins and building Vencord
-from source. Some commands may have changed since the video was published.
+The Discord tutorial explains how to add community-made plugins to the
+`src/userplugins` folder, build Vencord, and keep plugins up to date.
 
-## Contributors
-
-- **ChadGPT** (AI assistant)
