@@ -33,12 +33,21 @@ launch a game or add it to Registered Games if it does not appear.
 
 To be transparent, this plugin was fully coded by AI, and I have no clue what
 half of the code even does. I just let this get coded because I play a lot of
-GD and hate it when a random ass Discord sound fucks up my run, but I'm a lazy
-piece of shit and don't want to do two extra clicks to put myself on/off DND every
-time I open and close GD. I enslaved poor ChatGPT to optimize this so anyone
-can use it for their specific games easily without coding it themselves. So have fun ig!
+GD and hate it when a random ass Discord sound fucks up my run. However, I'm a
+lazy piece of shit and don't want to do two extra clicks to put myself on/off DND
+every time I open and close GD. Basically, I enslaved poor ChatGPT to make this
+customizable, so anyone can easily use it for their specific games without
+coding it themselves. So have fun ig!
 
 ## Build
 
-Build and install Vencord from this source checkout, then restart Discord.
+Want to build and install this plugin yourself? Check out this video:
 
+[How To Install Custom Plugins on Vencord (YouTube)](https://www.youtube.com/watch?v=3anTy0EdvsE)
+
+The video walks through installing custom Vencord plugins and building Vencord
+from source. Some commands may have changed since the video was published.
+
+## Contributors
+
+- **ChadGPT** (AI assistant)
