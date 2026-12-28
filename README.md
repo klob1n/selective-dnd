@@ -44,9 +44,4 @@ coding it themselves. So have fun ig!
 Vencord is not modular, so you need to build it from source to add custom plugins.
 
 - **First-time setup:** Follow the [official custom plugins guide](https://docs.vencord.dev/installing/custom-plugins/).
-- **Installing userplugins:** See the [Vencord Discord tutorial in #userplugins](https://discord.com/channels/1015060230222131221/1257038407503446176).
 - **Video tutorial:** [How To Install Custom Plugins on Vencord (YouTube)](https://www.youtube.com/watch?v=3anTy0EdvsE).
-
-The Discord tutorial explains how to add community-made plugins to the
-`src/userplugins` folder, build Vencord, and keep plugins up to date.
-
