@@ -39,7 +39,7 @@ every time I open and close GD. Basically, I enslaved poor ChatGPT to make this
 customizable, so anyone can easily use it for their specific games without
 coding it themselves. So have fun ig!
 
-## Build 
+## Build
 
 Vencord is not modular, so you need to build it from source to add custom plugins.
 
